@@ -1,0 +1,4 @@
+# Compiled programs do not belong in the repository
+*.exe
+*.o
+password_checker
